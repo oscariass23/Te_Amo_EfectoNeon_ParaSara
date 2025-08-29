@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.container {
+    z-index: 10;
+    position: relative;
+}
+
+.heart {
+    font-size: 8rem;
+    animation: heartbeat 1.5s ease-in-out infinite;
+    margin-bottom: 2rem;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.message {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3), 0 0 10px rgba(255, 255, 255, 0.5); }
+    to { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3), 0 0 20px rgba(255, 255, 255, 0.8); }
+}
+
+.audio-message {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+    .heart {
+        font-size: 6rem;
+    }
+    
+    .message {
+        font-size: 2rem;
+    }
+    
+    .audio-message {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "te-amo-efecto-neon",
+  "version": "1.0.0",
+  "description": "Página web romántica con efecto neon - TE AMO",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "build": "echo 'Build completado'",
+    "test": "echo 'No hay tests configurados'"
+  },
+  "keywords": [
+    "romantic",
+    "love",
+    "neon",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/te-amo-efecto-neon.git"
+  },
+  "homepage": "https://tu-usuario.github.io/te-amo-efecto-neon"
+}
